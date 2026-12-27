@@ -13,7 +13,7 @@ title: Research
 
 Here is my publication:
 
-[Operator Learning](https://github.com/neuraloperator/neuraloperator) applied to star forming regions. These active rgions of star formation are characterized by complex physical processes that are difficult to model with traditional numerical methods. Further, the observations lose crucial parameters the are required by traditional models. We are developing neural operators to learn the underlying physics of these regions and to predict future states of the system.
+[Operator Learning](https://github.com/neuraloperator/neuraloperator) applied to star forming regions. These active regions of star formation are characterized by complex physical processes that are difficult to model with traditional numerical methods. Further, the observations lose crucial parameters the are required by traditional models. We are developing neural operators to learn the underlying physics of these regions and to predict future states of the system.
   - "Modeling Turbulent and Self-Gravitating Fluids with Fourier Neural Operators." **Poletti, K.**, Offner, S. & Ward, R. - APL Machine Learning, 2025, [link](https://pubs.aip.org/aip/aml/article/3/2/026118/3350987)
 
 I am curious about these topics but not actively researching:

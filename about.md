@@ -27,7 +27,7 @@ displayRandomImage();
 
 :wave: Hi, I'm Keith Poletti, a Research Software Engineer at the [Institute of Science and Technology Austria (ISTA)](https://www.ist.ac.at/en/home/). My day-to-day involves building scientific code for research problems and improving the quality of computing services for ISTA researchers. I earned my Master's in Computational Science, Engineering, and Mathematics at UT Austin, advised by [Dr. Stella S. R. Offner](https://sites.google.com/view/stellaoffner/home) and [Dr. Rachel A. Ward](https://rachelward.site/). 
 
-Before my Master's, I studied Aerospace Engineering and Astrophysics at the University of Colorado Boulder. I researched [image tracking software](https://github.com/KPoletti/GaN-NanoWire-Image-Tracking-) for GaN nanowires with [Dr. Charles Rogers](https://spot.colorado.edu/~rogersct/index.html) and [Dr. Daniel Dessau](https://dessau.appspot.com/). Later as part of Dr. Robert Marshall's [LAIR Lab](https://culair.weebly.com/), I designed, tested, and manufactuered very low frequency analog circuit board for the [CANVAS CubeSat](https://culair.weebly.com/canvas.html).
+Before my Master's, I studied Aerospace Engineering and Astrophysics at the University of Colorado Boulder. I researched [image tracking software](https://github.com/KPoletti/GaN-NanoWire-Image-Tracking-) for GaN nanowires with [Dr. Charles Rogers](https://spot.colorado.edu/~rogersct/index.html) and [Dr. Daniel Dessau](https://dessau.appspot.com/). Later as part of Dr. Robert Marshall's [LAIR Lab](https://ccar.colorado.edu/lair/index.html), I designed, tested, and manufactuered a very low frequency analog circuit board for the [CANVAS CubeSat](https://ccar.colorado.edu/lair/canvas.html).
 
 My Links
 - [GitHub](https://github.com/KPoletti/)
